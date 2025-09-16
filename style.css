@@ -1,0 +1,68 @@
+/* Reset default margin, padding, and box-sizing for all elements */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling: center content vertically & horizontally, column layout, background color */
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(230, 196, 245, 0.758);
+    transition: all ease 0.3s;
+}
+
+/* Popup message styling */
+.pop {
+    position: fixed;           /* fixed position to stay at top-right corner */
+    top: 20px;
+    right: 20px;
+    background: #64b96d;      
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    opacity: 0;                /* hidden by default */
+    transform: translateY(-10px); /* initial position for smooth slide */
+    pointer-events: none;      /* prevent interaction */
+    transition: opacity 0.3s ease, transform 0.3s ease; /* smooth fade and slide */
+}
+
+/* Popup visible state */
+.pop.show {
+    opacity: 1;                /* fade in */
+    transform: translateY(0);  /* slide in */
+}
+
+/* Image container styling */
+.img-container{
+    text-align: center;
+}
+
+/* Images inside container styling */
+.img-container img{
+    margin: 10px;
+    border-radius: 10px;
+    background-color: lightgray;
+    width: 300px;
+    height: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0, 0.5);
+}
+
+/* Button styling */
+.btn{
+    padding: 10px 20px;
+    margin: 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: slateblue;
+    color: white;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+.btn:hover{
+    background-color: rgb(70, 45, 234);
+}
